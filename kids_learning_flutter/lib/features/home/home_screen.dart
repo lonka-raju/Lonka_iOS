@@ -12,7 +12,9 @@ import '../../core/widgets/motion_scope.dart';
 import '../../core/widgets/stats_bar.dart';
 import '../../core/widgets/tile_helpers.dart';
 import '../../data/things.dart';
+import '../draw/paint_screen.dart';
 import '../games/games_screen.dart';
+import '../iq/iq_hub.dart';
 import '../learn/letters_screen.dart';
 import '../learn/numbers_screen.dart';
 import '../learn/things_screen.dart';
@@ -46,6 +48,8 @@ final _categories = <_Category>[
   _Category('vegetables', 'vegetables', '🥕', _GlyphStyle.emoji,
       (_) => const ThingsScreen(kind: ThingKind.vegetable)),
   _Category('games', 'games', '🎮', _GlyphStyle.emoji, (_) => const GamesScreen()),
+  _Category('draw', 'draw', '🖊', _GlyphStyle.emoji, (_) => const PaintScreen()),
+  _Category('iq', 'iq', '🧩', _GlyphStyle.emoji, (_) => const IqHubScreen()),
   _Category('stickers', 'stickers', '🏆', _GlyphStyle.emoji, (_) => const StickersScreen()),
 ];
 

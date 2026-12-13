@@ -32,17 +32,29 @@
   -->
   <!-- <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover"> -->
 
+  <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" media="(prefers-color-scheme: light)" content="#E6F6FF">
+  <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#1B1740">
+
   <!-- iOS meta tags & icons -->
   <meta name="mobile-web-app-capable" content="yes">
   <meta name="apple-mobile-web-app-status-bar-style" content="black">
   <meta name="apple-mobile-web-app-title" content="Little Learners">
-  <link rel="apple-touch-icon" href="icons/Icon-192.png">
+  <link rel="apple-touch-icon" href="icons/Icon-192.png" media="(prefers-color-scheme: light)">
+  <link rel="apple-touch-icon" href="icons/Icon-192-dark.png" media="(prefers-color-scheme: dark)">
 
   <!-- Favicon -->
-  <link rel="icon" type="image/png" href="favicon.png"/>
+  <link rel="icon" type="image/png" href="favicon.png" media="(prefers-color-scheme: light)"/>
+  <link rel="icon" type="image/png" href="favicon-dark.png" media="(prefers-color-scheme: dark)"/>
 
   <title>Little Learners</title>
   <link rel="manifest" href="manifest.json">
+  <style>
+    body { margin: 0; background: #E6F6FF; }
+    @media (prefers-color-scheme: dark) {
+      body { background: #1B1740; }
+    }
+  </style>
 </head>
 <body>
   <!--
